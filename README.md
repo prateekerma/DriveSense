@@ -5,11 +5,11 @@ rear vehicle detection, and driver distraction/drowsiness monitoring, shown on a
 
 Capstone project, Embedded Systems Development, Conestoga College.
 
-<!-- Demo: open this README in GitHub's web editor and drag DriveSense_highlight.mp4 onto this line.
-     GitHub uploads it and replaces it with an embedded player. -->
 
-<!-- TODO: link the full 5-minute narrated demo (e.g. YouTube, unlisted) -->
-[Changes since the capstone](CHANGES.md)
+
+https://github.com/user-attachments/assets/dd8972a3-f5c0-4ae3-bae4-bb1db08e8d72
+
+
 
 ---
 
