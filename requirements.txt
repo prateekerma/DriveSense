@@ -1,0 +1,11 @@
+# Tested on Python 3.11 in replay mode. The original Pi 5 environment used mediapipe 0.10.18 and ultralytics 8.3.235 (torch 2.9.1).
+ultralytics==8.3.235
+torch==2.5.1
+torchvision==0.20.1
+mediapipe==0.10.18
+numpy==1.26.4
+PyQt5==5.15.9
+PyQtWebEngine==5.15.6
+
+# Raspberry Pi only (live mode): install from apt, not pip
+#   sudo apt install python3-picamera2
