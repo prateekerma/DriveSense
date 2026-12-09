@@ -169,6 +169,6 @@ map.html            Leaflet map for the dashboard's second screen
 
 ## Team
 
-Built jointly by **Victor Tomoloju** and **Prateek Verma** as our capstone project, supervised by
+Built jointly by **Victor Tomoloju**(https://github.com/da-vics) and **Prateek Verma** as our capstone project, supervised by
 Prof. Alan Smith, Conestoga College. Original capstone repository:
 [da-vics/DriveSense](https://github.com/da-vics/DriveSense).
